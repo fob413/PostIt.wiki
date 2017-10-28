@@ -1,7 +1,7 @@
 ### **Q:** Why should I use posit?
 Postit makes it easy for you to send and receive priority messages> to other users on the the platform in the same group as you, with the main aim of the users getting to see your messages.
 
-### **Q:** Is it easy to use?
+### **Q:** Is PostIt easy to use?
 Yes! Ease of use was one of the design goals, therefore the user interface was designed to be simple with clear and concise layouts, with descriptive action buttons for the users to have easy access on the application.
 
 ### **Q:** Is PostIt free?
